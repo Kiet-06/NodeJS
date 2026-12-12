@@ -88,25 +88,25 @@ npm start
 
 Terminal hiển thị `Server đang chạy tại http://localhost:3000`:
 
-![Cách chạy](images/7-cachchay.png)
+![Cách chạy](images/7-cachchay.jpg)
 
 ### Bước 5. Kết quả trên localhost
 
 **Trang bìa** – `http://localhost:3000/`
 
-![Trang bìa](images/1-trangchu.png)
+![Trang bìa](images/1-trangchu.jpg)
 
 **Giới thiệu** – `http://localhost:3000/about`
 
-![Giới thiệu](images/2-gioithieu.png)
+![Giới thiệu](images/2-gioithieu.jpg)
 
 **Kỹ năng** – `http://localhost:3000/skills`
 
-![Kỹ năng](images/3-kynang.png)
+![Kỹ năng](images/3-kynang.jpg)
 
 **Sở thích** – `http://localhost:3000/hobbies`
 
-![Sở thích](images/4-sothich.png)
+![Sở thích](images/4-sothich.jpg)
 
 **Liên hệ** – `http://localhost:3000/contact`
 
@@ -114,7 +114,7 @@ Terminal hiển thị `Server đang chạy tại http://localhost:3000`:
 
 **Trang 404** – truy cập đường dẫn không tồn tại, ví dụ `http://localhost:3000/abc`
 
-![Trang 404](images/6-404.png)
+![Trang 404](images/6-404.jpg)
 
 ## Phần 2. Khảo sát và triển khai trên free host
 
