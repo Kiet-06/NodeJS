@@ -97,7 +97,7 @@ const results = products.filter((p) => normalize(p.name).includes(normalize(name
 npm start
 ```
 
-![Cách chạy](images/7-cachchay.png)
+![Cách chạy](images/6-cachchay.png)
 
 ### Bước 5. Kết quả trên localhost
 
