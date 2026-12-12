@@ -1,0 +1,72 @@
+:root{
+  --ink:#172A45; --text:#1B2230; --paper:#F4F7F1; --sage:#E3EAE0; --line:#B9C5B8;
+  --violet:#5A3E9B; --red:#B8323B; --gold:#A98530;
+  --serif:"Fraunces",Georgia,serif; --sans:"Be Vietnam Pro",system-ui,sans-serif;
+  --mono:"Courier Prime","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{background:var(--ink)}
+body{margin:0;font:400 1rem/1.65 var(--sans);color:var(--text);background:var(--ink);min-height:100vh;display:flex;flex-direction:column}
+a{color:var(--violet)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px;background:var(--paper);padding:.5rem 1rem}
+.skip:focus{left:1rem;top:1rem;z-index:5}
+
+.top{display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:center;justify-content:space-between;padding:1rem clamp(1rem,4vw,3rem);color:#EEF2EA}
+.brand{font:700 1.25rem var(--serif);color:#EEF2EA;text-decoration:none}
+.top ul{display:flex;flex-wrap:wrap;gap:.25rem;list-style:none;margin:0;padding:0}
+.top nav a{display:block;padding:.4rem .9rem;color:#C9D4E6;text-decoration:none;border-radius:6px 6px 0 0}
+.top nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.top nav a[aria-current="page"]{background:var(--paper);color:var(--ink);font-weight:600}
+
+.sheet{flex:1;width:min(1000px,100% - 2rem);margin:0 auto;background:var(--paper);padding:clamp(1.5rem,5vw,3.5rem);border-radius:4px 4px 0 0;box-shadow:inset 0 0 0 1px var(--line)}
+h1{font:700 clamp(2rem,5vw,3.2rem)/1.1 var(--serif);color:var(--ink);margin:0 0 1rem}
+h2{font:600 1.25rem/1.3 var(--serif);color:var(--ink);margin:0 0 .4rem}
+.lead{font-size:1.1rem;max-width:60ch}
+.foot{text-align:center;padding:1rem;font-size:.85rem;color:#9FB0CB;background:var(--ink)}
+
+/* Trang bìa: trang dữ liệu hộ chiếu */
+.datapage{display:grid;grid-template-columns:200px 1fr;gap:2rem;align-items:start}
+.photo{aspect-ratio:3/4;display:grid;place-items:center;background:var(--sage);border:1px solid var(--line);font:700 3.5rem var(--serif);color:var(--ink)}
+.datapage dl{margin:1.5rem 0}
+.datapage dl div{display:grid;grid-template-columns:9rem 1fr;border-bottom:1px solid var(--line);padding:.5rem 0}
+dt{font-size:.85rem;color:#4A5A72}
+dd{margin:0;font-weight:500}
+.hint{font-size:.95rem;color:#4A5A72}
+.mrz{grid-column:1/-1;margin:1rem 0 0;padding:1rem;background:var(--sage);font:400 clamp(.7rem,2.3vw,1.15rem)/1.5 var(--mono);letter-spacing:.06em;overflow:hidden;white-space:nowrap;color:var(--ink)}
+
+/* Giới thiệu và liên hệ */
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem}
+.prose p{max-width:62ch;margin:0 0 1rem}
+.facts div{display:grid;grid-template-columns:7.5rem 1fr;gap:.5rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
+.facts.wide div{grid-template-columns:8rem 1fr}
+.facts{margin:0}
+
+/* Kỹ năng: con dấu */
+.stamps{list-style:none;padding:0;margin:2rem 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.75rem 1.5rem}
+.stamp{display:flex;flex-direction:column;gap:.15rem;padding:1rem 1.1rem;border:3px double currentColor;border-radius:10px;background:transparent}
+.stamp strong{font:700 1.35rem var(--serif)}
+.stamp .lv{font-weight:600;font-size:.9rem}
+.stamp .nt{font-size:.9rem;color:var(--text)}
+.s0{color:var(--violet);transform:rotate(-1.8deg)}
+.s1{color:var(--red);transform:rotate(1.2deg)}
+.s2{color:var(--ink);transform:rotate(-.6deg)}
+
+/* Sở thích */
+.entries{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:1.5rem;max-width:68ch}
+.entries li{border-left:4px solid var(--gold);padding-left:1.1rem}
+.entries p{margin:0}
+
+/* Trang 404 */
+.denied{text-align:center;padding:2rem 0}
+.denied .code{font:700 clamp(4rem,14vw,8rem)/1 var(--serif);color:var(--red);margin:0;display:inline-block;border:6px double var(--red);padding:.1em .35em;transform:rotate(-4deg)}
+.denied h1{margin-top:1.5rem}
+.denied code{background:var(--sage);padding:.1rem .4rem;font-family:var(--mono)}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:6px;text-decoration:none;font-weight:600}
+.btn:hover{background:var(--violet)}
+
+@media (max-width:720px){
+  .datapage,.two{grid-template-columns:1fr}
+  .photo{max-width:160px}
+  .datapage dl div{grid-template-columns:1fr}
+}
