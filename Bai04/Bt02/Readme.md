@@ -97,29 +97,29 @@ const results = products.filter((p) => normalize(p.name).includes(normalize(name
 npm start
 ```
 
-![Cách chạy](images/6-cachchay.png)
+![Cách chạy](images/6-cachchay.jpg)
 
 ### Bước 5. Kết quả trên localhost
 
 **Danh sách sản phẩm** – `http://localhost:3000/products`
 
-![Danh sách](images/1-trangchu.png)
+![Danh sách](images/1-trangchu.jpg)
 
 **Chi tiết sản phẩm** – `http://localhost:3000/products/LK01`
 
-![Chi tiết](images/2-sanpham.png)
+![Chi tiết](images/2-sanpham.jpg)
 
 **Tìm kiếm theo tên** – `http://localhost:3000/search?name=cam bien`
 
-![Tìm kiếm](images/3-timkiem.png)
+![Tìm kiếm](images/3-timkiem.jpg)
 
 **Lọc theo giá** – `http://localhost:3000/filter?maxPrice=50000`
 
-![Lọc giá](images/4-loc.png)
+![Lọc giá](images/4-loc.jpg)
 
 **Không tìm thấy sản phẩm** – `http://localhost:3000/products/LK99`
 
-![Không tìm thấy](images/5-khongtimthay.png)
+![Không tìm thấy](images/5-khongtimthay.jpg)
 
 ## Phần 2. Khảo sát và triển khai trên free host
 
